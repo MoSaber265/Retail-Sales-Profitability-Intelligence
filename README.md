@@ -31,7 +31,7 @@
 - [Project Overview](#-project-overview)
 - [Business Objectives](#-business-objectives)
 - [Dataset](#-dataset)
-- [Tools & Technologies](#-tools--technologies)
+- [Tools & Technologies](#️-tools--technologies)
 - [Project Workflow](#-project-workflow)
 - [Analysis Areas](#-analysis-areas)
 - [Power BI Dashboard](#-power-bi-dashboard)
@@ -155,14 +155,14 @@ The project follows an analytical workflow:
 
 ## 📈 Analysis Areas
 
-The project explores six important areas of retail performance:
+The project explores six important areas of retail performance.
 
 <details>
 <summary><b>1. Executive Overview</b></summary>
 
 A high-level overview of the overall business performance.
 
-Focus areas:
+**Focus areas:**
 - Total sales and profit.
 - Orders and customer metrics.
 - Overall business performance.
@@ -175,7 +175,7 @@ Focus areas:
 
 Analyzing sales and profitability across product categories and subcategories.
 
-Focus areas:
+**Focus areas:**
 - Category-level sales and profit.
 - Subcategory profitability.
 - Regional performance.
@@ -188,7 +188,7 @@ Focus areas:
 
 Understanding geographical differences in business performance.
 
-Focus areas:
+**Focus areas:**
 - Regional sales and profit.
 - Profit margins across regions.
 - Comparing regional performance.
@@ -201,7 +201,7 @@ Focus areas:
 
 Understanding customer contribution to business performance.
 
-Focus areas:
+**Focus areas:**
 - Customer sales and profit.
 - Segment performance.
 - Customer profitability.
@@ -214,7 +214,7 @@ Focus areas:
 
 Investigating the relationship between discount strategies and profitability.
 
-Focus areas:
+**Focus areas:**
 - Discount levels and total sales.
 - Discount impact on profit.
 - Profit margins across discount levels.
@@ -227,7 +227,7 @@ Focus areas:
 
 Evaluating product-level performance and identifying profitable and loss-making products.
 
-Focus areas:
+**Focus areas:**
 - Product sales and profit.
 - Product profit margins.
 - Profitable products.
@@ -246,7 +246,7 @@ The interactive Power BI report consists of **six analytical pages**, each provi
 A high-level view of overall business performance, including sales, profit, orders, customers, and key business trends.
 
 <p align="center">
-  <img src="assets/dashboard/executive-overview.png" width="100%" alt="Executive Overview Dashboard" />
+  <img src="assets/dashboard/executive-overview.PNG" width="100%" alt="Executive Overview Dashboard" />
 </p>
 
 ---
@@ -256,7 +256,7 @@ A high-level view of overall business performance, including sales, profit, orde
 Analyzing sales and profitability across product categories and subcategories, highlighting profitable and loss-making areas.
 
 <p align="center">
-  <img src="assets/dashboard/category-analysis.png" width="100%" alt="Category Analysis Dashboard" />
+  <img src="assets/dashboard/category-analysis.PNG" width="100%" alt="Category Analysis Dashboard" />
 </p>
 
 ---
@@ -266,7 +266,7 @@ Analyzing sales and profitability across product categories and subcategories, h
 Comparing sales, profit, and profitability performance across different geographical regions.
 
 <p align="center">
-  <img src="assets/dashboard/regional-analysis.png" width="100%" alt="Regional Analysis Dashboard" />
+  <img src="assets/dashboard/regional-analysis.PNG" width="100%" alt="Regional Analysis Dashboard" />
 </p>
 
 ---
@@ -276,7 +276,7 @@ Comparing sales, profit, and profitability performance across different geograph
 Understanding customer contribution, segment performance, and identifying loss-making customers.
 
 <p align="center">
-  <img src="assets/dashboard/customer-analysis.png" width="100%" alt="Customer Analysis Dashboard" />
+  <img src="assets/dashboard/customer-analysis.PNG" width="100%" alt="Customer Analysis Dashboard" />
 </p>
 
 ---
@@ -286,7 +286,7 @@ Understanding customer contribution, segment performance, and identifying loss-m
 Exploring how discount levels affect sales, profit, and profit margins.
 
 <p align="center">
-  <img src="assets/dashboard/discount-analysis.png" width="100%" alt="Discount Analysis Dashboard" />
+  <img src="assets/dashboard/discount-analysis.PNG" width="100%" alt="Discount Analysis Dashboard" />
 </p>
 
 ---
@@ -296,12 +296,12 @@ Exploring how discount levels affect sales, profit, and profit margins.
 Evaluating product-level sales, profit margins, and identifying profitable and loss-making products.
 
 <p align="center">
-  <img src="assets/dashboard/product-analysis.png" width="100%" alt="Product Analysis Dashboard" />
+  <img src="assets/dashboard/product-analysis.PNG" width="100%" alt="Product Analysis Dashboard" />
 </p>
 
 ---
 
-**Power BI Report:** [`Retail_Sales_Analysis.pbix`](PowerBI/Retail_Sales_Analysis.pbix)
+**Power BI Report:** [Retail_Sales_Analysis.pbix](PowerBI/Retail_Sales_Analysis.pbix)
 
 ---
 
@@ -315,8 +315,8 @@ The project also includes a Machine Learning component focused on predicting ord
 
 ### Project Files
 
-- **Notebook:** [`01_Profitability_Prediction.ipynb`](Machine_Learning/notebooks/01_Profitability_Prediction.ipynb)
-- **Trained Model:** [`profitability_logistic_regression.joblib`](Machine_Learning/models/profitability_logistic_regression.joblib)
+- **Notebook:** [01_Profitability_Prediction.ipynb](Machine_Learning/notebooks/01_Profitability_Prediction.ipynb)
+- **Trained Model:** [profitability_logistic_regression.joblib](Machine_Learning/models/profitability_logistic_regression.joblib)
 
 The notebook contains the model development workflow, while the trained model is saved for future use.
 
@@ -329,12 +329,12 @@ Retail-Sales-Profitability-Intelligence/
 │
 ├── assets/
 │   └── dashboard/
-│       ├── executive-overview.png
-│       ├── category-analysis.png
-│       ├── regional-analysis.png
-│       ├── customer-analysis.png
-│       ├── discount-analysis.png
-│       └── product-analysis.png
+│       ├── executive-overview.PNG
+│       ├── category-analysis.PNG
+│       ├── regional-analysis.PNG
+│       ├── customer-analysis.PNG
+│       ├── discount-analysis.PNG
+│       └── product-analysis.PNG
 │
 ├── data/
 │   └── Retail_Sales_Analysis.csv
