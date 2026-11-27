@@ -210,18 +210,8 @@ Focus areas:
 
 ---
 
-## 📊 Power BI Dashboard
+<img width="1457" height="822" alt="image" src="https://github.com/user-attachments/assets/559d8b6e-68d3-44bc-9fdb-8872b8f941e0" />
 
-An interactive Power BI report was developed to present the main analytical findings.
-
-The dashboard contains four analytical sections:
-
-| Dashboard Page | Main Focus |
-|---|---|
-| Category Analysis | Categories, subcategories, and regional profitability |
-| Customer Analysis | Customer and segment performance |
-| Discount Analysis | Discount strategies and their impact on profit |
-| Product Analysis | Product-level sales and profitability |
 
 **Dashboard File:**
 
